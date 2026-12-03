@@ -1,0 +1,6 @@
+{
+  "name": "PySprint — Interactive Python for Android",
+  "description": "Mobile-first Python tutorial app with interactive code challenges, offline Python execution, and persistent offline progress tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
